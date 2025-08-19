@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutrition with [Your Name]</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555;
+      --brand: #3cb371;
+      --card: #f9f9f9;
+      --border: #e5e5e5;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 50;
+    }
+    header h1 { font-size: 1.25rem; color: var(--brand); margin: 0; }
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--brand); }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem;
+      background: linear-gradient(to right, #e6f7ef, #fafffb);
+    }
+    .hero h2 { font-size: 2.2rem; margin-bottom: 1rem; }
+    .hero p { color: var(--muted); max-width: 600px; margin: 0 auto; }
+
+    .container { width: min(1100px, 92%); margin: 0 auto; padding: 3rem 0; }
+
+    .section-title { font-size: 1.6rem; margin-bottom: 1rem; }
+    .section-desc { color: var(--muted); margin-bottom: 2rem; }
+
+    .grid { display: grid; gap: 1.5rem; }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      transition: all 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--brand); }
+    .card h3 { margin-top: 0; }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid var(--border);
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>[Your Name]</h1>
+    <nav>
+      <a href="#blogs">Blogs</a>
+      <a href="#lectures">Lectures</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome, I’m [Your Name]</h2>
+    <p>A nutritionist passionate about making evidence-based nutrition simple, practical, and accessible. Here I share insights from my lectures, blogs, and experiences in the field of health and performance.</p>
+  </section>
+
+  <main class="container">
+    <section id="blogs">
+      <h2 class="section-title">Latest Blogs</h2>
+      <p class="section-desc">Quick, insightful reads on nutrition, performance, and healthy living.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Fueling for Endurance</h3>
+          <p>How to structure carbs and protein for half marathon training and recovery.</p>
+        </div>
+        <div class="card">
+          <h3>Understanding Intermittent Fasting</h3>
+          <p>Benefits, myths, and practical tips for balancing fasting with active lifestyles.</p>
+        </div>
+        <div class="card">
+          <h3>Smart Snacking</h3>
+          <p>Simple swaps and snack ideas to maintain energy and concentration throughout the day.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lectures">
+      <h2 class="section-title">Lectures & Events</h2>
+      <p class="section-desc">Catch me at upcoming lectures and workshops where I share practical nutrition strategies.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Sports Nutrition Workshop</h3>
+          <p>Date: 12 Oct 2025<br>Location: London, UK</p>
+        </div>
+        <div class="card">
+          <h3>Nutrition & Mental Performance</h3>
+          <p>Date: 22 Nov 2025<br>Location: Online Webinar</p>
+        </div>
+        <div class="card">
+          <h3>Healthy Eating on a Budget</h3>
+          <p>Date: 10 Dec 2025<br>Location: St. Mary’s University</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-desc">I’m a qualified nutritionist with a BSc in Nutrition, currently focusing on helping athletes and individuals optimise their health and performance. My approach combines science with real-life strategies, making nutrition simple and effective.</p>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-desc">Interested in collaborating, attending a lecture, or learning more? Reach out below:</p>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" style="background:var(--brand); color:#fff; padding:0.8rem 1.2rem; border:none; border-radius:0.6rem; cursor:pointer; font-weight:600;">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 [Your Name] · Nutrition Insights & Blogs
+  </footer>
+</body>
+</html>
